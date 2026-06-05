@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: const MyHomePage(title: 'Flutter Números Primos'),
     );
   }
 }
@@ -129,7 +129,7 @@ class _MyHomePageState extends State<MyHomePage> {
           // wireframe for each widget.
           mainAxisAlignment: .center,
           children: [
-            const Text('You have pushed the button this many times:'),
+            const Text('Tienes que aplastar el botón para ver el siguiente número primo:'),
             // Cambiamos el texto para reflejar que mostramos números primos
             Text(
               '$_currentPrime', // Mostramos el número primo actual
